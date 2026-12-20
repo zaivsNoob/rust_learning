@@ -1,0 +1,7 @@
+[package]
+name = "ownership_lab"
+version = "0.1.0"
+edition = "2024"
+default-run = "ownership_lab"
+
+[dependencies]
